@@ -5,7 +5,7 @@
 _repo="${ZSWAPMON_REPO:-TheHolm/zswapmon}"
 
 pkgname='zswapmon-bin'
-pkgver='0.1.0'
+pkgver='0.2.0'
 pkgrel='1'
 pkgdesc='Utility for monitoring zswap status and statistics'
 arch=('x86_64' 'aarch64' 'armv7h')
